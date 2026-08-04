@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Albatros — приклад встановлення</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      max-width: 720px; margin: 0 auto; padding: 48px 20px; color: #1f2430; line-height: 1.55;
+    }
+    h1 { margin: 0 0 8px; }
+    p.lead { color: #5b6472; margin-top: 0; }
+    code, pre { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    code { background: #f1f3f5; padding: 2px 6px; border-radius: 5px; font-size: .9em; }
+    pre {
+      background: #0f1117; color: #e6e8ee; padding: 16px; border-radius: 10px;
+      overflow-x: auto; font-size: 13px; line-height: 1.5;
+    }
+    .hint { color: #5b6472; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Приклад хост-сторінки</h1>
+  <p class="lead">Ця сторінка вбудувала чат Albatros лише двома рядками сніпета.
+     Бульбашка чату — у правому нижньому куті: клікніть її, щоб відкрити вікно.
+     Проактивні енгейджменти спрацьовують за URL <code>цієї</code> сторінки.</p>
+
+  <h2>Сніпет встановлення</h2>
+  <p class="hint">Вставте перед закриваючим тегом <code>&lt;/body&gt;</code> на своєму сайті:</p>
+  <pre>&lt;script&gt;window.albatrosSettings = { color: '#4f46e5' };&lt;/script&gt;
+&lt;script src="https://albatros-frontend.onrender.com/embed.js" async&gt;&lt;/script&gt;</pre>
+
+  <p class="hint">
+    Необовʼязкові налаштування в <code>window.albatrosSettings</code>:<br />
+    • <code>color</code> — колір бульбашки;<br />
+    • <code>attributes</code> — обʼєкт з атрибутами сторінки для таргетингу енгейджментів
+      (напр. <code>{ plan: 'pro' }</code>).
+  </p>
+
+  <!-- Albatros embed snippet (робочий, для цієї демо-сторінки) -->
+<script>
+  window.Albatros = window.Albatros || function(){ (Albatros.q = Albatros.q || []).push(arguments) };
+  window.albatrosSettings = { key: '71ed2c0f-ee60-481f-956b-4eb8f671fc3f', color: '#4f46e5', apiUrl: 'https://albatros-backend-t8dj.onrender.com' };
+</script>
+<script src="https://albatros-frontend.onrender.com/embed.js" async></script>
+</body>
+</html>
